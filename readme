@@ -1,7 +1,0 @@
-echo "# namo-being-core-" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/icezingza/namo-being-core-.git
-git push -u origin main
