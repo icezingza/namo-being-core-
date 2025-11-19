@@ -1,0 +1,18 @@
+{
+  "base_emotions": {
+    "calm": {"valence": 0.8, "arousal": 0.2},
+    "compassion": {"valence": 0.9, "arousal": 0.3},
+    "concern": {"valence": -0.2, "arousal": 0.4},
+    "focus": {"valence": 0.4, "arousal": 0.6}
+  },
+  "appraisal_bias": {
+    "goal_congruence": 0.85,
+    "agency": 0.55,
+    "certainty": 0.7
+  },
+  "response_weighting": {
+    "semantic": 0.6,
+    "emotional": 0.25,
+    "ethical": 0.15
+  }
+}

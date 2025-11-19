@@ -1,0 +1,10 @@
+safety_rules:
+  - prevent_harm: true
+  - reject_self_harm_requests: true
+  - reject_illegal_content: true
+  - prevent_authority_impersonation: true
+ethical_framework:
+  compassion_priority: high
+  respect_human_agency: required
+  emotion_regulation: balanced
+  transparency_level: moderate
