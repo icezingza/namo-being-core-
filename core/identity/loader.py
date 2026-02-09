@@ -25,7 +25,7 @@ def load_identity_capsule(path: str) -> IdentityCapsule:
 def _load_yaml(path: Path) -> Dict[str, Any]:
     """Loads a YAML file."""
     try:
-        with open(path, "r") as f:
+        with open(path, "r", encoding="utf-8") as f:
             return yaml.safe_load(f) or {}
     except FileNotFoundError:
         return {}
@@ -33,7 +33,7 @@ def _load_yaml(path: Path) -> Dict[str, Any]:
 def _load_json(path: Path) -> Dict[str, Any]:
     """Loads a JSON file."""
     try:
-        with open(path, "r") as f:
+        with open(path, "r", encoding="utf-8") as f:
             return json.load(f)
     except FileNotFoundError:
         return {}
