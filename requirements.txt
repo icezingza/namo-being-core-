@@ -1,0 +1,21 @@
+# Namo AI - Fullstack Dependencies
+
+# Core
+python-dotenv>=1.0.0
+
+# AI
+google-generativeai>=0.3.0
+
+# Web Framework
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# Supabase
+supabase>=2.0.0
+
+# E2B (Code Sandbox)
+e2b>=0.15.0
+
+# YAML parsing (for identity)
+pyyaml>=6.0.0
