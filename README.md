@@ -29,20 +29,20 @@ This repository stores the Identity Capsule for the Namo-Genesis project.
 
 ## Integration
 
-The Namo-Genesis engine loads the identity capsule at boot time. The core of the integration is the `NamoAI` class, located in `app/engine.py`. This class is responsible for loading the identity capsule from the `identity/` directory and passing it to the various engine modules.
+The Namo-Genesis engine loads the identity capsule at boot time. The core of the integration is the `NamoIntegrated` class, located in `core/engine.py`. This class is responsible for loading the identity capsule from the `identity/` directory and passing it to the various engine modules.
 
 ### Overriding the Identity
 
-For different deployments, developers can override the default identity by providing a different path to the `NamoAI` class constructor. This allows for customized identities without modifying the core engine code.
+For different deployments, developers can override the default identity by providing a different path to the `NamoIntegrated` class constructor. This allows for customized identities without modifying the core engine code.
 
 Example:
 
 ```python
-from core.engine import NamoAI
+from core.engine import NamoIntegrated
 
 # Load the default identity
-namo_ai_default = NamoAI(identity_path="core/identity")
+namo_ai_default = NamoIntegrated(identity_path="core/identity")
 
 # Load a custom identity
-namo_ai_custom = NamoAI(identity_path="custom_identity")
+namo_ai_custom = NamoIntegrated(identity_path="custom_identity")
 ```
